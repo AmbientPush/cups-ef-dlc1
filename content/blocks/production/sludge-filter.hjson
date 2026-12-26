@@ -14,14 +14,14 @@ liquidCapacity: 50
 itemCapacity: 20
 
 outputItems: [
-    efdlc-scrap/1
-    efdlc-copper/1
-    efdlc-arsenic/2
+  efdlc-scrap/1
+  efdlc-copper/1
+  efdlc-arsenic/2
 ]
 
 
 consumes: {
-	liquids: [
+  liquids: [
     efdlc-toxic-sludge/0.1333333333333333333333333
     efdlc-neutralizer/0.01666666666666666666666666
   ]
@@ -50,28 +50,28 @@ drawer: {
     }
     {
       type: DrawLiquidRegion
-		  suffix: -liquid
+      suffix: -liquid
       drawLiquid: efdlc-toxic-sludge
       alpha: 0.9
       padding: 3
     }
     {
-    type: drawParticles
-    color:  8fc003FF
-	particleRad: 10
-	particleLife: 300
-	fadeMargin: 1
-	rotateScl: 15
-	circleStroke: 0
+      type: drawParticles
+      color:  8fc003FF
+      particleRad: 10
+      particleLife: 300
+      fadeMargin: 1
+      rotateScl: 15
+      circleStroke: 0
     }
-		{
-			type: DrawRegion
-			suffix: -rotator
-			spinSprite: true
-			rotateSpeed: 1.5
-		},
-		{
-			type: DrawDefault
-		}
+    {
+      type: DrawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: 1.5
+    },
+    {
+      type: DrawDefault
+    }
   ]
 }

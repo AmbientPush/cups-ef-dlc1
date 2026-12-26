@@ -25,8 +25,8 @@ plans: [
     type: AssemblerUnitPlan
     unit: minke
     requirements: [
-    ef-dlc-dlc-scrap-wall/6
-    ef-dlc-dlc-boat1/2
+      ef-dlc-dlc-scrap-wall/6
+      ef-dlc-dlc-boat1/2
     ]
     time: 3600
   }

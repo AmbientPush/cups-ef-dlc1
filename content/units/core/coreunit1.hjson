@@ -33,8 +33,8 @@ mineSpeed: 6
 mineRange: 60
 
 mineItems: [
-efdlc-scrap
-efdlc-copper
+  efdlc-scrap
+  efdlc-copper
 ]
 
 
@@ -45,7 +45,7 @@ abilities: [
     effect: missileTrailShort
     x: 5.25
     y: -5.25
-size: 1
+    size: 1
     interval: 3.5
     minVelocity: 0.4
   }
@@ -55,7 +55,7 @@ size: 1
     effect: missileTrailShort
     x: -5.25
     y: -5.25
-size: 1
+    size: 1
     interval: 3.5
     minVelocity: 0.4
   }

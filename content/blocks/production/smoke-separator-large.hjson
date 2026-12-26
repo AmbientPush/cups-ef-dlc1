@@ -14,19 +14,19 @@ liquidCapacity: 100
 itemCapacity: 25
 
 outputLiquids: [
-    efdlc-ozone/0.5
+  efdlc-ozone/0.5
 ]
 
 
 consumes: {
   power: 0.3
-	liquids: [
+  liquids: [
     efdlc-carbon-dioxide/0.2
     efdlc-neutralizer/0.1
   ]
-	items: [
-	efdlc-arsenic/1
-	]
+  items: [
+    efdlc-arsenic/1
+  ]
 }
 craftTime: 60
 
@@ -44,63 +44,63 @@ requirements: [
 drawer: {
   type: DrawMulti
   drawers: [
-## CO2 window
+    ## CO2 window
     {
       type: DrawRegion
       suffix: -bottom
     }
     {
       type: DrawLiquidRegion
-		  suffix: -liquid2
+      suffix: -liquid2
       drawLiquid: efdlc-carbon-dioxide
       alpha: 1
       padding: 3
     } 
-		{
-			type: DrawRegion
-			suffix: -rotator
-			spinSprite: true
-			rotateSpeed: -1.5
-		}    
-## O3 window
+    {
+      type: DrawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: -1.5
+    }    
+    ## O3 window
     {
       type: DrawRegion
       suffix: -bottom2
     }
     {
       type: DrawLiquidRegion
-		  suffix: -liquid
+      suffix: -liquid
       drawLiquid: efdlc-ozone
       alpha: 1
       padding: 3
     }
 
 
-		{
-			type: DrawDefault
-		}
-	{
-type: DrawCrucibleFlame
-flameRad: 0
-circleRad: 0
-particles: 8
-particleSize: 2
-circleStroke: 0
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawCrucibleFlame
+      flameRad: 0
+      circleRad: 0
+      particles: 8
+      particleSize: 2
+      circleStroke: 0
 
-x: -4
-y: 3.75
-	},
-	{
-type: DrawCrucibleFlame
-flameRad: 0
-circleRad: 0
-particles: 8
-particleSize: 2
-circleStroke: 0
+      x: -4
+      y: 3.75
+    },
+    {
+      type: DrawCrucibleFlame
+      flameRad: 0
+      circleRad: 0
+      particles: 8
+      particleSize: 2
+      circleStroke: 0
 
-x: -0.5
-y:  0.25
-	}
+      x: -0.5
+      y:  0.25
+    }
 
   ]
 }

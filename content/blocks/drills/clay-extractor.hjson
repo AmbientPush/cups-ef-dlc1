@@ -14,10 +14,10 @@ liquidCapacity: 20
 squareSprite: false
 
 consumes: {
-    power: 0.1
-liquids: [
-      efdlc-neutralizer/0.05
-]
+  power: 0.1
+  liquids: [
+    efdlc-neutralizer/0.05
+  ]
 }
 
 outputItem: efdlc-clay/1
@@ -27,8 +27,8 @@ ambientSound: hum
 ambientSoundVolume: 0.06
 
 requirements: [
-efdlc-scrap/25
-efdlc-copper/30
+  efdlc-scrap/25
+  efdlc-copper/30
 ]
 
 drawer: {
@@ -51,8 +51,8 @@ drawer: {
       spinSprite: true
       rotateSpeed: 2
     }
-	{
-	  type: DrawDefault
+    {
+      type: DrawDefault
     }
 
 
@@ -76,8 +76,8 @@ craftEffect: {
     length: 16
     baseLength: 0
     cone: 40
- #   sizeInterp: pow3In
- #   interp: swing 
+    #   sizeInterp: pow3In
+    #   interp: swing 
     useRotation: false
   }
 }

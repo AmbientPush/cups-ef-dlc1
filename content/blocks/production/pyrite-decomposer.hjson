@@ -13,21 +13,21 @@ liquidCapacity: 150
 itemCapacity: 25
 
 outputItems: [
-    efdlc-iron/2
-    efdlc-sulphur/4
+  efdlc-iron/2
+  efdlc-sulphur/4
 ]
 
 ### Used to output hydrogen sulfide, either re-add that or remove this message.
 
 consumes: {
   power: 3
-	liquids: [
+  liquids: [
     efdlc-carbon-dioxide/0.016666666666666666666
     efdlc-neutralizer/0.1
   ]
-	items: [
-  efdlc-pyrite/2
-	]
+  items: [
+    efdlc-pyrite/2
+  ]
 }
 craftTime: 120
 
@@ -53,41 +53,41 @@ drawer: {
       suffix: -rail
     }
     {
-	  type: DrawGlowRegion
-	  suffix: -rail-glow
-	  glowScale: 5
-	  color: fffbce
-	}
+      type: DrawGlowRegion
+      suffix: -rail-glow
+      glowScale: 5
+      color: fffbce
+    }
     {
       type: DrawLiquidRegion
-		  suffix: -liquid-1
+      suffix: -liquid-1
       drawLiquid: efdlc-hydrogen-sulfide
       alpha: 0.45
       padding: 3
     }
     {
       type: DrawLiquidRegion
-		  suffix: -liquid-2
+      suffix: -liquid-2
       drawLiquid: efdlc-neutralizer
       alpha: 0.45
       padding: 3
     }
     {
-    type: drawParticles
+      type: drawParticles
 
-	x: 5.5
-	y: -5.5
-    color: BFB760FF
-	particleRad: 4
-	particleSize: 2
-	particleLife: 360
-	fadeMargin: 1
-	rotateScl: 3
-	circleStroke: 0
+      x: 5.5
+      y: -5.5
+      color: BFB760FF
+      particleRad: 4
+      particleSize: 2
+      particleLife: 360
+      fadeMargin: 1
+      rotateScl: 3
+      circleStroke: 0
     },
-		{
-			type: DrawDefault
-		}
+    {
+      type: DrawDefault
+    }
   ]
 }
 updateEffectSpread: 0
@@ -95,59 +95,59 @@ updateEffectChance: 1
 updateEffect: {
   type: MultiEffect
   effects: [
-  {
-    type: ParticleEffect
-    particles: 10
-    lifetime: 60
-    sizeFrom: 0.25
-    baseRotation: 135
-    sizeTo: 2
-    colorFrom: 666666FF
-    colorTo: 66666600
-    length: 16
-    baseLength: 0
-    cone: 0
-
-    useRotation: false
-	offset: 45
-	offsetX: 0.375
-	offsetY: 0
-  },
     {
-    type: ParticleEffect
-    particles: 10
-    lifetime: 60
-    sizeFrom: 0.25
-    baseRotation: 135
-    sizeTo: 2
-    colorFrom: 666666FF
-    colorTo: 66666600
-    length: 16
-    baseLength: 0
-    cone: 0
+      type: ParticleEffect
+      particles: 10
+      lifetime: 60
+      sizeFrom: 0.25
+      baseRotation: 135
+      sizeTo: 2
+      colorFrom: 666666FF
+      colorTo: 66666600
+      length: 16
+      baseLength: 0
+      cone: 0
 
-    useRotation: false
-	offset: 45
-	offsetX: 2.5
-	offsetY: 0
-  },
+      useRotation: false
+      offset: 45
+      offsetX: 0.375
+      offsetY: 0
+    },
     {
-    type: ParticleEffect
-    particles: 10
-    lifetime: 60
-    sizeFrom: 0.25
-    baseRotation: 45
-    sizeTo: 2
-    colorFrom: 666666FF
-    colorTo: 66666600
-    length: 16
-    baseLength: 0
-    cone: 20
+      type: ParticleEffect
+      particles: 10
+      lifetime: 60
+      sizeFrom: 0.25
+      baseRotation: 135
+      sizeTo: 2
+      colorFrom: 666666FF
+      colorTo: 66666600
+      length: 16
+      baseLength: 0
+      cone: 0
 
-    useRotation: false
-	offset: 45
-	offsetX: 4.5
-	offsetY: 0
-  }
-]
+      useRotation: false
+      offset: 45
+      offsetX: 2.5
+      offsetY: 0
+    },
+    {
+      type: ParticleEffect
+      particles: 10
+      lifetime: 60
+      sizeFrom: 0.25
+      baseRotation: 45
+      sizeTo: 2
+      colorFrom: 666666FF
+      colorTo: 66666600
+      length: 16
+      baseLength: 0
+      cone: 20
+
+      useRotation: false
+      offset: 45
+      offsetX: 4.5
+      offsetY: 0
+    }
+  ]
 }

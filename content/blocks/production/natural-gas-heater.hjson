@@ -18,16 +18,16 @@ category: crafting
 
 
 requirements: [
-	efdlc-scrap/50
-	efdlc-copper/25
-    efdlc-cupride/15
+  efdlc-scrap/50
+  efdlc-copper/25
+  efdlc-cupride/15
 ]
 
 
 consumes: {
-	liquids: [
-        efdlc-natural-gas/0.025
-	]
+  liquids: [
+    efdlc-natural-gas/0.025
+  ]
 }
 
 sideHeat: [1]
@@ -36,22 +36,22 @@ drawer: {
   type: DrawMulti
   drawers: [
     {
-	  type: DrawDefault
-	},
-############
+      type: DrawDefault
+    },
+    ############
     {
-	  type: DrawRegion
+      type: DrawRegion
       suffix: -top
-	},
-	{
-type: DrawCrucibleFlame
-flameRad: 0
-particles: 15
-particleSize: 2
-	}
+    },
     {
-	  type: DrawHeatOutput
-	}
+      type: DrawCrucibleFlame
+      flameRad: 0
+      particles: 15
+      particleSize: 2
+    }
+    {
+      type: DrawHeatOutput
+    }
   ]
 } 
 

@@ -11,20 +11,20 @@ liquidBoostIntensity: 1
 rotateSpeed: 4
 squareSprite: false
 consumes: {
-       liquid: {
-           liquid: efdlc-slag
-           amount: 0.05
-           optional: false
-           booster: false
-       }
-  },
-    liquidBoostIntensity: 1
+  liquid: {
+    liquid: efdlc-slag
+    amount: 0.05
+    optional: false
+    booster: false
+  }
+},
+liquidBoostIntensity: 1
 requirements: [
-efdlc-scrap/35
-efdlc-copper/20
+  efdlc-scrap/35
+  efdlc-copper/20
 ]
 ## yes I know, you dont need to say it
-    ambientSound: drill,
-    ambientSoundVolume: 0.1
+ambientSound: drill,
+ambientSoundVolume: 0.1
 
 category: production

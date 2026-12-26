@@ -12,71 +12,71 @@ rotateSpeed: 4,
 hovering: false,
 targetAir: true
 weapons: [
-{
-name: dlc-boat2-gun
-x: 0
-y: 0
-mirror: false
-shoot: {
-type: ShootPattern
-shots: 1
-shotDelay: 0
-}
-top: true
-inaccuracy: 0
-rotate: true
-reload: 90
-recoil: 2
-ejectEffect: none
-rotateSpeed: 4
+  {
+    name: dlc-boat2-gun
+    x: 0
+    y: 0
+    mirror: false
+    shoot: {
+      type: ShootPattern
+      shots: 1
+      shotDelay: 0
+    }
+    top: true
+    inaccuracy: 0
+    rotate: true
+    reload: 90
+    recoil: 2
+    ejectEffect: none
+    rotateSpeed: 4
 
     shootSound: shootDiffuse
     shootSoundVolume: 0.4
 
-   parts: [
-  {
-    type: RegionPart
-    suffix: -pin
-	mirror: false
-	under: true
-	heatLayerOffset: 0
-	outline: true
-	moveX: 0
-	moveY: -3.5
-	progress: {
-	type: reload
-	}
-  }
-]
-
-bullet: {
-
-shootEffect: [
-    	{
-    	type: ParticleEffect
-    	particles: 8
-    	lifetime: 30
-    	layer: 100.2
-    	cone: 25
-    	length: 25
-    	sizeFrom: 0.5
-    	sizeTo: 3
-    	colorFrom: E2A000FF
-    	colorTo: E2A00000
-      },
-    	{
-    	type: ParticleEffect
-    	particles: 6
-    	lifetime: 10
-    	layer: 100.1
-    	cone: 20
-    	length: 20
-    	sizeFrom: 0.25
-    	sizeTo: 3
-    	colorFrom: E2A000FF
-    	colorTo: E2A00000
+    parts: [
+      {
+        type: RegionPart
+        suffix: -pin
+        mirror: false
+        under: true
+        heatLayerOffset: 0
+        outline: true
+        moveX: 0
+        moveY: -3.5
+        progress: {
+          type: reload
+        }
       }
-  	]
+    ]
+
+    bullet: {
+
+      shootEffect: [
+        {
+          type: ParticleEffect
+          particles: 8
+          lifetime: 30
+          layer: 100.2
+          cone: 25
+          length: 25
+          sizeFrom: 0.5
+          sizeTo: 3
+          colorFrom: E2A000FF
+          colorTo: E2A00000
+        },
+        {
+          type: ParticleEffect
+          particles: 6
+          lifetime: 10
+          layer: 100.1
+          cone: 20
+          length: 20
+          sizeFrom: 0.25
+          sizeTo: 3
+          colorFrom: E2A000FF
+          colorTo: E2A00000
+        }
+      ]
 
       lifeScaleRandMin: 1.05
       lifeScaleRandMax: 1.1
@@ -107,5 +107,5 @@ shootEffect: [
       }
     }
 
-}
+  }
 ]

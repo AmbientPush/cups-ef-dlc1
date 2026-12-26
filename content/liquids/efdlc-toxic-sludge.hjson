@@ -13,7 +13,7 @@ flammability: 0
 heatCapacity: 2
 viscosity: 0.8
 temperature: 0.2
-  
+
 blockReactive: true
 moveThroughBlocks: true
 spreadTarget: efdlc-pure-water

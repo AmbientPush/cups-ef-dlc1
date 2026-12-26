@@ -2,40 +2,40 @@ type: SteamVent
 blendGroup: dlc-shale-floor
 parent: dlc-shale-floor
 attributes: {
-   natural-gas: 1
+  natural-gas: 1
 }
 
 effectSpacing: 60
-effect:{
-    type: MultiEffect
-    effects: [
-        {
-            type: ParticleEffect
-            lifetime: 300
-            sizeInterp: slope
-            length: 40
-            baseLength: 4
-            sizeFrom: 2
-            sizeTo: 6
-            colorFrom: 9e8ec080
-            colorTo: 9e8ec000
-            layer: 61.8
-            cone: 45
-            baseRotation: 30
-        }
-        {
-            type: ParticleEffect
-            lifetime: 240
-            sizeInterp: slope
-            length: 60
-            baseLength: 4
-            sizeFrom: 1
-            sizeTo: 6
-            colorFrom: 9e8ec080
-            colorTo: 9e8ec000
-            layer: 61.9
-            cone: 30
-            baseRotation: 30
-        }
-    ]
+effect: {
+  type: MultiEffect
+  effects: [
+    {
+      type: ParticleEffect
+      lifetime: 300
+      sizeInterp: slope
+      length: 40
+      baseLength: 4
+      sizeFrom: 2
+      sizeTo: 6
+      colorFrom: 9e8ec080
+      colorTo: 9e8ec000
+      layer: 61.8
+      cone: 45
+      baseRotation: 30
+    }
+    {
+      type: ParticleEffect
+      lifetime: 240
+      sizeInterp: slope
+      length: 60
+      baseLength: 4
+      sizeFrom: 1
+      sizeTo: 6
+      colorFrom: 9e8ec080
+      colorTo: 9e8ec000
+      layer: 61.9
+      cone: 30
+      baseRotation: 30
+    }
+  ]
 }

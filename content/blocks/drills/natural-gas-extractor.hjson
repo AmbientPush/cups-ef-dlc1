@@ -16,9 +16,9 @@ hasPower: false
 
 craftTime: 60
 consumes: {
-liquids: [
-efdlc-neutralizer/0.01666666666666666
-]
+  liquids: [
+    efdlc-neutralizer/0.01666666666666666
+  ]
 }
 outputLiquid: efdlc-natural-gas/0.1
 liquidCapacity: 30
@@ -27,9 +27,9 @@ hasItems: false
 itemCapacity: 0
 
 requirements: [
-    efdlc-scrap/120
-    efdlc-copper/75
-    efdlc-cupride/25
+  efdlc-scrap/120
+  efdlc-copper/75
+  efdlc-cupride/25
 ]
 
 
@@ -51,16 +51,16 @@ drawer: {
       padding: 3
     },
     {
-    type: drawParticles
-	color: 9e8ec0
-    colorFrom: 9e8ec0
-	colorTo: 9e8ec0FF
-	particleRad: 7
-	particleLife: 300
-	particleSize: 3
-	fadeMargin: 1
-	rotateScl: 1.25
-	circleStroke: 0
+      type: drawParticles
+      color: 9e8ec0
+      colorFrom: 9e8ec0
+      colorTo: 9e8ec0FF
+      particleRad: 7
+      particleLife: 300
+      particleSize: 3
+      fadeMargin: 1
+      rotateScl: 1.25
+      circleStroke: 0
     }
     {
       type: DrawRegion
@@ -70,24 +70,24 @@ drawer: {
 }
 
 craftEffect: {
-    type: RadialEffect
-    layer: 118
-    rotationSpacing: 60
-    amount: 8
-    lengthOffset: 6
-    effect: {
-      particles: 1
-      length: 40
-      lifetime: 240
-      cone: 40
-      baseRotation: 32
-      useRotation: false 
-      sizeFrom: 0
-      sizeTo: 6
-      colorFrom: e0e0e066
-      colorTo: e0e0e000
-      sizeInterp: pow2Out
-      interp: pow2Out
-      layer: 111
-   			 }
-		   }
+  type: RadialEffect
+  layer: 118
+  rotationSpacing: 60
+  amount: 8
+  lengthOffset: 6
+  effect: {
+    particles: 1
+    length: 40
+    lifetime: 240
+    cone: 40
+    baseRotation: 32
+    useRotation: false 
+    sizeFrom: 0
+    sizeTo: 6
+    colorFrom: e0e0e066
+    colorTo: e0e0e000
+    sizeInterp: pow2Out
+    interp: pow2Out
+    layer: 111
+  }
+}

@@ -14,20 +14,20 @@ liquidCapacity: 75
 itemCapacity: 50
 
 outputItems: [
-    efdlc-concrete/6
+  efdlc-concrete/6
 ]
 
 
 consumes: {
   power: 1
-	liquids: [
+  liquids: [
     efdlc-pure-water/0.6
     efdlc-neutralizer/0.2
   ]
-	items: [
-  efdlc-scrap/3
-  efdlc-clay/15
-	]
+  items: [
+    efdlc-scrap/3
+    efdlc-clay/15
+  ]
 }
 craftTime: 180
 
@@ -51,35 +51,35 @@ drawer: {
     }
     {
       type: DrawLiquidRegion
-		  suffix: -liquid
+      suffix: -liquid
       drawLiquid: efdlc-pure-water
       alpha: 0.45
       padding: 3
     }
     {
-    type: drawParticles
-    color:  8d8d8dFF
-	particleRad: 14
-	particleLife: 240
-	fadeMargin: 1
-	rotateScl: 15
-	circleStroke: 0
+      type: drawParticles
+      color:  8d8d8dFF
+      particleRad: 14
+      particleLife: 240
+      fadeMargin: 1
+      rotateScl: 15
+      circleStroke: 0
     }
-		{
-			type: DrawRegion
-			suffix: -rotator
-			spinSprite: true
-			rotateSpeed: 3
-		},
-		{
-			type: DrawRegion
-			suffix: -rotator2
-			spinSprite: true
-			rotateSpeed: -3
-		}    
-		{
-			type: DrawDefault
-		}
+    {
+      type: DrawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: 3
+    },
+    {
+      type: DrawRegion
+      suffix: -rotator2
+      spinSprite: true
+      rotateSpeed: -3
+    }    
+    {
+      type: DrawDefault
+    }
   ]
 }
 
@@ -88,23 +88,23 @@ updateEffectChance: 1
 updateEffect: {
   type: MultiEffect
   effects: [
-  {
-    type: ParticleEffect
-    particles: 1
-    lifetime: 60
-    sizeFrom: 0.25
-    sizeTo: 2
-    colorFrom: d0c3af99
-    colorTo: d0c3af00
-    length: 16
-    baseLength: 8
-    cone: 45
-    useRotation: false
-	offset: 0
-    baseRotation: 135
-	offsetX: 10
-	offsetY: 0
-	layer: 100
-  }
-]
+    {
+      type: ParticleEffect
+      particles: 1
+      lifetime: 60
+      sizeFrom: 0.25
+      sizeTo: 2
+      colorFrom: d0c3af99
+      colorTo: d0c3af00
+      length: 16
+      baseLength: 8
+      cone: 45
+      useRotation: false
+      offset: 0
+      baseRotation: 135
+      offsetX: 10
+      offsetY: 0
+      layer: 100
+    }
+  ]
 }
